@@ -1,0 +1,32 @@
+# ==============================================================================
+# CODEOWNERS — Cloud9 Technologies (Chimwemwe, Kitwe, Zambia)
+# Owner: Benjamin Simenda (@Cloud9cafe6) | https://benjaminsimenda.github.io
+# Contact: +260 963 451 908 / +260 773 008 574 | WhatsApp: +260 964 926 142
+# Note: The LAST matching rule in this file takes precedence.
+# ==============================================================================
+
+# 1. Default owner for all files across the repository
+*                       @Cloud9cafe6
+
+# 2. Documentation, Company Profiles & Markdown files
+/docs/                  @Cloud9cafe6
+*.md                    @Cloud9cafe6
+
+# 3. GitHub Workflows, CI/CD, Pages & Deployment Config
+/.github/               @Cloud9cafe6
+/infra/                 @Cloud9cafe6
+/deploy/                @Cloud9cafe6
+Dockerfile*             @Cloud9cafe6
+docker-compose*.yml     @Cloud9cafe6
+
+# 4. Web, Frontend, Backend & API directories
+/frontend/              @Cloud9cafe6
+/backend/               @Cloud9cafe6
+/api/                   @Cloud9cafe6
+/public/                @Cloud9cafe6
+/src/                   @Cloud9cafe6
+
+# 5. Security, Compliance & Sensitive Configs
+/SECURITY.md            @Cloud9cafe6
+/auth/                  @Cloud9cafe6
+**/migrations/          @Cloud9cafe6
